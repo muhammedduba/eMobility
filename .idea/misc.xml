@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectRootManager" version="2" languageLevel="JDK_11" default="true" project-jdk-name="11" project-jdk-type="JavaSDK">
+    <output url="file://$PROJECT_DIR$/out" />
+  </component>
+  <component name="StoredSessionsInfoStore">
+    <option name="sessions">
+      <list>
+        <SessionInfoState>
+          <option name="id" value="20260726-123909-afd7bbc6-2182-49f7-bfb3-4979886bff84" />
+          <option name="lastUpdateTimestamp" value="1785058749996" />
+          <option name="responseMode" value="Agent" />
+          <option name="title" value="New Agent Session" />
+          <option name="user" value="mouhamaddouba025@gmail.com" />
+        </SessionInfoState>
+      </list>
+    </option>
+  </component>
+</project>
