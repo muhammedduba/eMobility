@@ -5,6 +5,12 @@ import 'package:test/test.dart';
 
 void main() {
   group('frame codec', () {
+    test('field names line up with the tags', () {
+      expect(FrameCodec.fieldNames.length, FrameCodec.tagOffsets.length);
+      expect(FrameCodec.fieldSizes.length, FrameCodec.tagOffsets.length);
+      final last = FrameCodec.tagOffsets.last + 1 + FrameCodec.fieldSizes.last;
+      expect(last, 213);
+    });
     test('tags sit at the offsets the original app checks', () {
       final bytes = FrameCodec.encode(ScooterFrame());
       expect(bytes.length, 220);

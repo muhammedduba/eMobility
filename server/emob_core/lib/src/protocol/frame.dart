@@ -301,6 +301,25 @@ class FrameCodec {
     _Field(91, _T.i8), // light
   ];
 
+  /// Name of each tagged field, in frame order (for frame inspectors).
+  static const List<String> fieldNames = [
+    'errorCode', 'batteryPercentage', 'actualMileage', 'predictedMileage',
+    'currentSpeed', 'totalRideMileage', 'totalRunTime', 'totalRideTime',
+    'bodyTemp', 'mosTemp', 'driverVolt', 'motorCurrent', 'avgSpeed',
+    'lockState', 'speedLimit', 'fullSpeed', 'scooterPower', 'rideMileage',
+    'roll', 'pitch', 'rideTime', 'runTime', 'batteryCapacity',
+    'totalBatteryCapacity', 'batteryDesignVoltage', 'batteryCycleTimes',
+    'batteryChargeTimes', 'batteryChargeCapacity', 'overDischargeTimes',
+    'overflowingTimes', 'remainingCapacity', 'remainingCapacityPercentage',
+    'batteryCurrent', 'batteryVolt', 'batteryTempS1', 'batteryTempS2',
+    'capacityCoulomb', 'capacityVoltage', 'batteryHealth',
+    'cell1', 'cell2', 'cell3', 'cell4', 'cell5', 'cell6', 'cell7', 'cell8',
+    'cell9', 'cell10', 'brake', 'mode', 'calculatedDrainCapacity', 'light',
+  ];
+
+  /// Value size in bytes of each field, in frame order.
+  static List<int> get fieldSizes => [for (final f in _fields) f.size];
+
   /// Byte offset of each tag in the frame.
   static final List<int> tagOffsets = () {
     final out = <int>[];
