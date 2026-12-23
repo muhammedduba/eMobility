@@ -1,0 +1,59 @@
+name: scooter_app
+description: "Hexabitz eMobility rider app - scan, pair over BLE and ride a Hexabitz scooter."
+publish_to: "none"
+version: 2.0.0+1
+
+environment:
+  sdk: ^3.14.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  material_ui: ^1.14.0
+  cupertino_ui: ^1.1.8
+  cupertino_icons: ^2.0.0
+  emob_core:
+    path: ../server/emob_core
+  flutter_bloc: ^9.1.0
+  provider: ^6.1.2
+  get_it: ^9.3.0
+  dio: ^5.8.0
+  easy_localization: ^3.0.7
+  shared_preferences: ^2.5.3
+  web_socket_channel: ^3.0.2
+  flutter_blue_plus: 1.36.8 # last BSD-3 release; 2.x needs a paid licence for companies
+  mobile_scanner: ^7.0.0
+  geolocator: ^14.0.0
+  flutter_map: ^8.1.1
+  latlong2: ^0.10.1
+  rxdart: ^0.28.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/translations/
+    - assets/images/
+  fonts:
+    - family: Readex
+      fonts:
+        - asset: assets/fonts/ReadexPro-300.ttf
+          weight: 300
+        - asset: assets/fonts/ReadexPro-400.ttf
+          weight: 400
+        - asset: assets/fonts/ReadexPro-500.ttf
+          weight: 500
+        - asset: assets/fonts/ReadexPro-600.ttf
+          weight: 600
+        - asset: assets/fonts/ReadexPro-700.ttf
+          weight: 700
+    - family: JetMono
+      fonts:
+        - asset: assets/fonts/JetBrainsMono-500.ttf
+          weight: 500
+        - asset: assets/fonts/JetBrainsMono-700.ttf
+          weight: 700

@@ -869,8 +869,17 @@ class EmobApi {
   Map<String, dynamic> _rideJson(Ride r, {bool track = true}) {
     final u = store.users[r.userId];
     final s = store.scooters[r.scooterId];
+    final preview = <List<double>>[];
+    if (!track && r.track.isNotEmpty) {
+      final step = math.max(1, r.track.length ~/ 24);
+      for (var i = 0; i < r.track.length; i += step) {
+        preview.add([r.track[i].lat, r.track[i].lng]);
+      }
+      preview.add([r.track.last.lat, r.track.last.lng]);
+    }
     return {
       ...r.toJson(withTrack: track),
+      if (!track) 'preview': preview,
       'riderName': u?.fullName,
       'username': u?.username,
       'serialNumber': s?.serialNumber,
